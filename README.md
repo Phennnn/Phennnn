@@ -18,7 +18,8 @@ Computer science student at National University, majoring in machine learning.
 
 I train the model, then build the thing it lives in.
 
-**Open to** full-stack, ML, and internship roles. I also take client work.
+**Open to** full-stack, ML, data science, and internship roles.<br/>
+**Taking client work** — [email me your idea](mailto:acesy40@gmail.com).
 
 </td>
 </tr>
@@ -30,8 +31,8 @@ I train the model, then build the thing it lives in.
 <tr>
 <td>
 
-- **[Pusoy Dos AI](https://github.com/Phennnn/pusoy-dos-rl)** — learned the Filipino card game by playing itself. Wins **50.5%** of four-player games; luck gets you 25%.
-- **[PokéScanner](https://github.com/Phennnn/Pokescanner)** — names 809 Pokémon. Cropping first took it from **52.0% to 72.4%**, same model.
+- **[Pusoy Dos AI](https://github.com/Phennnn/pusoy-dos-rl)** — learned the Filipino card game by playing itself. Wins **50.5%** of four-player games; luck gets you 25%. `🔧 still working on it`
+- **[PokéScanner](https://github.com/Phennnn/Pokescanner)** — names 809 Pokémon. Cropping first took it from **52.0% to 72.4%**, same model. `🔧 still working on it`
 - **[Song Map](https://github.com/Phennnn/Spotify-Clustering)** — 32,833 songs sorted by how they sound.
 - **[TrenPH](https://github.com/Phennnn/trenph)** — travel-time prediction for Metro Manila's LRT, MRT and PNR.
 - **[Dengue Risk](https://safsy.pages.dev/projects/dengue)** — outbreak risk for 12 Philippine cities, and why.
@@ -72,6 +73,12 @@ I train the model, then build the thing it lives in.
 <td width="38%"><img src="https://media.giphy.com/media/FBkoIf1VcuwfEBUiad/giphy.gif" width="100%" alt="Doctor Doom in green" /></td>
 </tr>
 </table>
+
+## 🃏 Built with Claude
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+
+I really love Claude. It writes and checks code with me, answers the buyers inside [Opisina](https://safsy.pages.dev/projects/opisina), and helped build my [portfolio](https://safsy.pages.dev). I'd rather say so.
 
 ## ♣ Stack
 
