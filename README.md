@@ -9,7 +9,7 @@
 
 <table>
 <tr>
-<td width="45%"><img src="https://media.giphy.com/media/MGMR0MgR3jqiq8ooEZ/giphy.gif" width="100%" alt="Doctor Doom" /></td>
+<td width="45%"><img src="https://media.giphy.com/media/MGMR0MgR3jqiq8ooEZ/giphy-downsized.gif" width="100%" alt="Doctor Doom" /></td>
 <td>
 
 ### `> whoami`
@@ -37,7 +37,7 @@ I train the model, then build the thing it lives in.
 - **[Dengue Risk](https://safsy.pages.dev/projects/dengue)** — outbreak risk for 12 Philippine cities, and why.
 
 </td>
-<td width="38%"><img src="https://media.giphy.com/media/ftMn5pXymZs1FDZOHL/giphy.gif" width="100%" alt="Gambit charging a card" /></td>
+<td width="38%"><img src="https://media.giphy.com/media/ftMn5pXymZs1FDZOHL/giphy-downsized.gif" width="100%" alt="Gambit charging a card" /></td>
 </tr>
 </table>
 
@@ -45,7 +45,7 @@ I train the model, then build the thing it lives in.
 
 <table>
 <tr>
-<td width="38%"><img src="https://media.giphy.com/media/3ZzZ4BvY55JiBTXv9p/giphy.gif" width="100%" alt="Gambit with his staff" /></td>
+<td width="38%"><img src="https://media.giphy.com/media/3ZzZ4BvY55JiBTXv9p/giphy-downsized.gif" width="100%" alt="Gambit with his staff" /></td>
 <td>
 
 - **[Centro de las Islas](https://safsy.pages.dev/projects/centro)** — a hotel booking site, and the front desk behind it.
@@ -69,7 +69,7 @@ I train the model, then build the thing it lives in.
 - **[Comic Shelf](https://safsy.pages.dev/projects/comic-shelf)** — every comic I own, on a 3D shelf.
 
 </td>
-<td width="38%"><img src="https://media.giphy.com/media/FBkoIf1VcuwfEBUiad/giphy.gif" width="100%" alt="Doctor Doom in green" /></td>
+<td width="38%"><img src="https://media.giphy.com/media/FBkoIf1VcuwfEBUiad/giphy-downsized.gif" width="100%" alt="Doctor Doom in green" /></td>
 </tr>
 </table>
 
@@ -93,7 +93,7 @@ I train the model, then build the thing it lives in.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b0f0c?style=flat-square&logo=postgresql&logoColor=ff3ea5)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0b0f0c?style=flat-square&logo=mongodb&logoColor=ff3ea5)
 
-<p align="center"><img src="https://media.giphy.com/media/U6qADt0daHbxCWKy3r/giphy.gif" width="420" alt="Gambit: got someone to play with" /></p>
+<p align="center"><img src="https://media.giphy.com/media/U6qADt0daHbxCWKy3r/giphy-downsized.gif" width="420" alt="Gambit: got someone to play with" /></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Phennnn/Phennnn/output/snake-dark.svg" />
