@@ -7,6 +7,8 @@ Open to full-stack, ML, and internship roles.
 
 I train the model, then build the thing it lives in.
 
+**[safsy.pages.dev](https://safsy.pages.dev)** — portfolio, with live demos
+
 <br clear="right" />
 
 ---
