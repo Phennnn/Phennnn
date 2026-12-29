@@ -9,7 +9,7 @@
 
 <table>
 <tr>
-<td width="45%"><img src="https://media.giphy.com/media/MGMR0MgR3jqiq8ooEZ/giphy.gif" width="100%" alt="Doctor Doom" /></td>
+<td width="45%"><img src="https://media.tenor.com/IQBuEkxx8BoAAAAM/marvel-tokon-marvel.gif" width="100%" alt="Doctor Doom" /></td>
 <td>
 
 ### `> whoami`
@@ -70,7 +70,16 @@ I train the model, then build the thing it lives in.
 - **[Comic Shelf](https://safsy.pages.dev/projects/comic-shelf)** — every comic I own, on a 3D shelf.
 
 </td>
-<td width="38%"><img src="https://media.giphy.com/media/FBkoIf1VcuwfEBUiad/giphy.gif" width="100%" alt="Doctor Doom in green" /></td>
+<td width="38%"><img src="https://media.tenor.com/oevWbs9UynEAAAAM/death-battle-doctor-doom.gif" width="100%" alt="Doctor Doom, classic fighting game sprite" /></td>
+</tr>
+</table>
+
+## ⚔️ Player select: Doom
+
+<table>
+<tr>
+<td width="50%"><img src="https://media.tenor.com/thhN5k9CfJkAAAAM/dr-doom-marvel-super-heroes.gif" width="100%" alt="Doctor Doom against Magneto in Marvel vs. Capcom 2" /></td>
+<td width="50%"><img src="https://media.tenor.com/iX3cQ7th3x0AAAAM/iron-man-doctor-doom.gif" width="100%" alt="Iron Man and Doctor Doom bursting out of two towers" /></td>
 </tr>
 </table>
 
