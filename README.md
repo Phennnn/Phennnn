@@ -87,6 +87,8 @@ I train the model, then build the thing it lives in.
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
+**Claude is cooking, but I own the kitchen.**
+
 I really love Claude. It writes and checks code with me, answers the buyers inside [Opisina](https://safsy.pages.dev/projects/opisina), and helped build my [portfolio](https://safsy.pages.dev). I'd rather say so.
 
 ## ♣ Stack
