@@ -2,6 +2,8 @@
 
 <p align="center">
 <a href="https://safsy.pages.dev"><img src="https://img.shields.io/badge/PORTFOLIO-safsy.pages.dev-3ddc6a?style=for-the-badge&labelColor=0b0f0c" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/safsy"><img src="https://img.shields.io/badge/LINKEDIN-safsy-3ddc6a?style=for-the-badge&labelColor=0b0f0c" alt="LinkedIn" /></a>
+<a href="mailto:acesy40@gmail.com"><img src="https://img.shields.io/badge/EMAIL-say%20hi-ff3ea5?style=for-the-badge&labelColor=0b0f0c" alt="Email" /></a>
 <a href="https://discord.com/users/725599475975979075"><img src="https://img.shields.io/badge/DISCORD-mr.insanity__-ff3ea5?style=for-the-badge&labelColor=0b0f0c" alt="Discord" /></a>
 </p>
 
@@ -17,7 +19,7 @@ Computer science student at National University, majoring in machine learning.
 I train the model, then build the thing it lives in.
 
 **Open to** full-stack, ML, data science, and internship roles.<br/>
-**Taking client work**
+**Taking client work** — [email me your idea](mailto:acesy40@gmail.com).
 
 </td>
 </tr>
